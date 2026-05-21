@@ -22,19 +22,19 @@
     "url": "https://app.matproof.com",
     "icon": "https://icons.duckduckgo.com/ip3/app.matproof.com.ico",
     "slug": "matproof-app",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.73%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "100.00%",
-    "time": 4218,
-    "timeDay": 44502,
-    "timeWeek": 44502,
-    "timeMonth": 44502,
-    "timeYear": 4218,
+    "status": "up",
+    "uptime": "99.91%",
+    "uptimeDay": "91.76%",
+    "uptimeWeek": "98.82%",
+    "uptimeMonth": "99.73%",
+    "uptimeYear": "99.91%",
+    "time": 4141,
+    "timeDay": 23782,
+    "timeWeek": 23782,
+    "timeMonth": 23782,
+    "timeYear": 4141,
     "dailyMinutesDown": {
-      "2026-05-21": 4
+      "2026-05-21": 119
     }
   },
   {
@@ -60,19 +60,19 @@
     "url": "https://portal.matproof.com",
     "icon": "https://icons.duckduckgo.com/ip3/portal.matproof.com.ico",
     "slug": "matproof-portal",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 3728,
-    "timeDay": 48240,
-    "timeWeek": 48240,
-    "timeMonth": 48240,
-    "timeYear": 3728,
+    "status": "up",
+    "uptime": "99.91%",
+    "uptimeDay": "92.02%",
+    "uptimeWeek": "98.86%",
+    "uptimeMonth": "99.74%",
+    "uptimeYear": "99.91%",
+    "time": 3599,
+    "timeDay": 24889,
+    "timeWeek": 24889,
+    "timeMonth": 24889,
+    "timeYear": 3599,
     "dailyMinutesDown": {
-      "2026-05-21": 0
+      "2026-05-21": 115
     }
   }
 ]
